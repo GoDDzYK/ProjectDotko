@@ -4,6 +4,7 @@ import logging
 import os
 import re
 import random
+from dotenv import load_dotenv
 from datetime import datetime, timedelta
 from aiogram import Bot, Dispatcher, types, F
 from aiogram.filters import Command
@@ -11,6 +12,8 @@ from aiogram.types import FSInputFile, URLInputFile, BufferedInputFile
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.context import FSMContext
+
+load_dotenv()
 
 # Настройка логирования
 logging.basicConfig(level=logging.INFO)
